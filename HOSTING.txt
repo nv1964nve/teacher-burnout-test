@@ -1,22 +1,40 @@
-# Ссылки для доступа в интернете (временный туннель Cloudflare)
+# Доступ к тесту в интернете
+
+## Публичные ссылки (Cloudflare Tunnel)
+
+Работают, пока на ПК запущены веб-сервер и туннель (см. start_online.ps1).
 
 Участник:
-https://ins-ind-proof-forbes.trycloudflare.com/
+https://tradition-must-yrs-locator.trycloudflare.com/
 
 Администратор:
-https://ins-ind-proof-forbes.trycloudflare.com/admin/login
+https://tradition-must-yrs-locator.trycloudflare.com/admin/login
 
 Пароль администратора: admin123
 
----
-ВАЖНО: туннель работает, пока на ПК запущены:
-  1) py web_app.py
-  2) tools\cloudflared.exe tunnel --url http://127.0.0.1:5000
+При новом запуске туннеля адрес может измениться — смотрите строку https://....trycloudflare.com в окне cloudflared.
 
-При перезагрузке ПК ссылка изменится. Для постоянного адреса см. DEPLOY.md (Render + GitHub).
+## Локальная сеть (тот же Wi‑Fi / офис)
 
-Локально на этом ПК:
-  Участник: http://127.0.0.1:5000/
-  Админ:    http://127.0.0.1:5000/admin/login
+Участник: http://192.168.1.52:5000/
+Админ:    http://192.168.1.52:5000/admin/login
 
-Папка проекта: C:\Users\nv202\teacher-burnout-test
+## Этот компьютер
+
+Участник: http://127.0.0.1:5000/
+Админ:    http://127.0.0.1:5000/admin/login
+
+## Постоянный хостинг (бесплатно, Render)
+
+Чтобы ссылка не менялась и работала без вашего ПК, опубликуйте проект на Render — инструкция в DEPLOY.md.
+
+## Папка проекта
+
+C:\Users\nv202\teacher-burnout-test
+
+## Быстрый запуск
+
+```powershell
+cd C:\Users\nv202\teacher-burnout-test
+.\start_online.ps1
+```

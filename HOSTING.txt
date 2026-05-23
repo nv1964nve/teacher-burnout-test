@@ -1,0 +1,22 @@
+# Ссылки для доступа в интернете (временный туннель Cloudflare)
+
+Участник:
+https://ins-ind-proof-forbes.trycloudflare.com/
+
+Администратор:
+https://ins-ind-proof-forbes.trycloudflare.com/admin/login
+
+Пароль администратора: admin123
+
+---
+ВАЖНО: туннель работает, пока на ПК запущены:
+  1) py web_app.py
+  2) tools\cloudflared.exe tunnel --url http://127.0.0.1:5000
+
+При перезагрузке ПК ссылка изменится. Для постоянного адреса см. DEPLOY.md (Render + GitHub).
+
+Локально на этом ПК:
+  Участник: http://127.0.0.1:5000/
+  Админ:    http://127.0.0.1:5000/admin/login
+
+Папка проекта: C:\Users\nv202\teacher-burnout-test

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.db-journal
+.DS_Store
+instance/
+tools/cloudflared.exe
+results.db
